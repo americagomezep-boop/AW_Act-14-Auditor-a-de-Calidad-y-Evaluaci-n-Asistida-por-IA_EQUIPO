@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTL TalentMatch | Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="CSS/miEstilo.css">
+</head>
+<body class="app-page">
+    <div class="app-layout">
+        <nav class="sidebar">
+            <a href="dashboard.html" class="side-link active" title="Inicio"><i class="bi bi-house-door-fill"></i></a>
+            <a href="favoritos.html" class="side-link" title="Favoritos"><i class="bi bi-star-fill"></i></a>
+            <a href="perfil.html" class="side-link" title="Mi perfil"><i class="bi bi-person-fill"></i></a>
+            <a href="busqueda.html" class="side-link" title="Buscar empleos"><i class="bi bi-search"></i></a>
+        </nav>
+
+        <main class="app-content container-fluid">
+            <header class="dashboard-header mb-4">
+                <h1>¡Hola! Bienvenido a UTL TalentMatch <span data-usuario>Usuario</span></h1>
+                <p>Completa tu perfil para obtener mejores coincidencias.</p>
+                <a href="perfil.html" class="btn btn-primary btn-sm"><i class="bi bi-person-fill"></i> Completar perfil</a>
+            </header>
+
+            <!-- CARRUSEL DE OPORTUNIDADES -->
+            <section class="mb-4">
+                <h2 class="section-label mb-3"><i class="bi bi-briefcase-fill"></i> Oportunidades recomendadas</h2>
+                <div id="carruselEmpleos" class="carousel slide shadow-sm rounded-4 overflow-hidden" data-bs-ride="carousel" data-bs-interval="5000">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carruselEmpleos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Vacante 1"></button>
+                        <button type="button" data-bs-target="#carruselEmpleos" data-bs-slide-to="1" aria-label="Vacante 2"></button>
+                        <button type="button" data-bs-target="#carruselEmpleos" data-bs-slide-to="2" aria-label="Vacante 3"></button>
+                        <button type="button" data-bs-target="#carruselEmpleos" data-bs-slide-to="3" aria-label="Vacante 4"></button>
+                        <button type="button" data-bs-target="#carruselEmpleos" data-bs-slide-to="4" aria-label="Vacante 5"></button>
+                        <button type="button" data-bs-target="#carruselEmpleos" data-bs-slide-to="5" aria-label="Vacante 6"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <!-- Vacante 1 -->
+                        <div class="carousel-item active">
+                            <div class="card border-0 bg-primary-subtle text-dark">
+                                <div class="card-body p-4 p-md-5">
+                                    <span class="badge text-bg-primary mb-2">90% de compatibilidad</span>
+                                    <h3 class="fw-bold">Desarrollador Web</h3>
+                                    <p class="mb-1"><strong>Empresa:</strong> Empresa tecnológica</p>
+                                    <p class="mb-1"><i class="bi bi-geo-alt"></i> León, Guanajuato</p>
+                                    <p class="mb-1"><i class="bi bi-currency-dollar"></i> $12,000 - $16,000</p>
+                                    <p class="mb-3">Oportunidad para desarrollar y mantener aplicaciones web.</p>
+                                    <a href="detalle-vacante.html" class="btn btn-primary">Ver vacante</a>
+                                    <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo01" data-puesto="Desarrollador Web" data-empresa="Empresa tecnológica" data-ubicacion="León, Guanajuato" data-salario="$12,000 - $16,000" data-modalidad="Híbrido" data-descripcion="Oportunidad para desarrollar y mantener aplicaciones web."><i class="bi bi-star-fill"></i> Favoritos</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vacante 2 -->
+                        <div class="carousel-item">
+                            <div class="card border-0 bg-info-subtle text-dark">
+                                <div class="card-body p-4 p-md-5">
+                                    <span class="badge text-bg-info mb-2">85% de compatibilidad</span>
+                                    <h3 class="fw-bold">Diseñador UX/UI</h3>
+                                    <p class="mb-1"><strong>Empresa:</strong> Agencia digital</p>
+                                    <p class="mb-1"><i class="bi bi-geo-alt"></i> León, Guanajuato</p>
+                                    <p class="mb-1"><strong>Modalidad:</strong> Híbrida</p>
+                                    <p class="mb-3">Diseño de interfaces y experiencias digitales.</p>
+                                    <a href="detalle-vacante.html" class="btn btn-info">Ver vacante</a>
+                                    <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo02" data-puesto="Diseñador UX/UI" data-empresa="Agencia digital" data-ubicacion="León, Guanajuato" data-salario="No especificado" data-modalidad="Híbrida" data-descripcion="Diseño de interfaces y experiencias digitales."><i class="bi bi-star-fill"></i> Favoritos</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vacante 3 -->
+                        <div class="carousel-item">
+                            <div class="card border-0 bg-success-subtle text-dark">
+                                <div class="card-body p-4 p-md-5">
+                                    <span class="badge text-bg-success mb-2">78% de compatibilidad</span>
+                                    <h3 class="fw-bold">Analista de datos</h3>
+                                    <p class="mb-1"><strong>Empresa:</strong> Consultora digital</p>
+                                    <p class="mb-1"><i class="bi bi-geo-alt"></i> León, Guanajuato</p>
+                                    <p class="mb-1"><strong>Modalidad:</strong> Presencial</p>
+                                    <p class="mb-3">Organización, análisis de información y generación de reportes.</p>
+                                    <a href="detalle-vacante.html" class="btn btn-success">Ver vacante</a>
+                                    <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo03" data-puesto="Analista de datos" data-empresa="Consultora digital" data-ubicacion="León, Guanajuato" data-salario="No especificado" data-modalidad="Presencial" data-descripcion="Organización, análisis de información y generación de reportes."><i class="bi bi-star-fill"></i> Favoritos</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vacante 4 -->
+                        <div class="carousel-item">
+                            <div class="card border-0 bg-warning-subtle text-dark">
+                                <div class="card-body p-4 p-md-5">
+                                    <span class="badge text-bg-warning mb-2">80% de compatibilidad</span>
+                                    <h3 class="fw-bold">Desarrollador móvil</h3>
+                                    <p class="mb-1">Desarrollo de aplicaciones móviles.</p>
+                                    <p class="mb-3">Participa en la creación y mejora de aplicaciones para dispositivos móviles.</p>
+                                    <a href="detalle-vacante.html" class="btn btn-warning">Ver vacante</a>
+                                    <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo04" data-puesto="Desarrollador móvil" data-empresa="No especificada" data-ubicacion="No especificada" data-salario="No especificado" data-modalidad="No especificada" data-descripcion="Desarrollo de aplicaciones móviles."><i class="bi bi-star-fill"></i> Favoritos</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vacante 5 -->
+                        <div class="carousel-item">
+                            <div class="card border-0 bg-secondary-subtle text-dark">
+                                <div class="card-body p-4 p-md-5">
+                                    <span class="badge text-bg-secondary mb-2">75% de compatibilidad</span>
+                                    <h3 class="fw-bold">Programador Java</h3>
+                                    <p class="mb-1">Programación y mantenimiento de sistemas.</p>
+                                    <p class="mb-3">Apoya el desarrollo de soluciones y aplicaciones utilizando Java.</p>
+                                    <a href="detalle-vacante.html" class="btn btn-secondary">Ver vacante</a>
+                                    <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo05" data-puesto="Programador Java" data-empresa="No especificada" data-ubicacion="No especificada" data-salario="No especificado" data-modalidad="No especificada" data-descripcion="Programación y mantenimiento de sistemas."><i class="bi bi-star-fill"></i> Favoritos</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vacante 6 -->
+                        <div class="carousel-item">
+                            <div class="card border-0 bg-danger-subtle text-dark">
+                                <div class="card-body p-4 p-md-5">
+                                    <span class="badge text-bg-danger mb-2">72% de compatibilidad</span>
+                                    <h3 class="fw-bold">Soporte técnico</h3>
+                                    <p class="mb-1">Atención y solución de problemas tecnológicos.</p>
+                                    <p class="mb-3">Brinda asistencia a usuarios y equipos de trabajo para resolver incidencias.</p>
+                                    <a href="detalle-vacante.html" class="btn btn-danger">Ver vacante</a>
+                                    <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo06" data-puesto="Soporte técnico" data-empresa="No especificada" data-ubicacion="No especificada" data-salario="No especificado" data-modalidad="No especificada" data-descripcion="Atención y solución de problemas tecnológicos."><i class="bi bi-star-fill"></i> Favoritos</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselEmpleos" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselEmpleos" data-bs-slide="next">
+                        <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- DOS TARJETAS DE OPORTUNIDADES -->
+            <section class="mb-4">
+                <h2 class="section-label mb-3">Vacantes destacadas</h2>
+                <div class="row g-3">
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="job-card h-100">
+                            <span class="job-tag">Desarrollador Web</span>
+                            <div class="job-info mt-3">
+                                <p><strong>Empresa:</strong> Empresa tecnológica</p>
+                                <p><strong>Ubicación:</strong> León, Guanajuato</p>
+                                <p><strong>Salario:</strong> $12,000 - $16,000</p>
+                            </div>
+                            <p class="compatibility">Compatibilidad: 90%</p>
+                            <a href="detalle-vacante.html" class="btn btn-light btn-sm">Ver vacante</a>
+                            <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo01" data-puesto="Desarrollador Web" data-empresa="Empresa tecnológica" data-ubicacion="León, Guanajuato" data-salario="$12,000 - $16,000" data-modalidad="Híbrido" data-descripcion="Oportunidad para desarrollar y mantener aplicaciones web."><i class="bi bi-star-fill"></i> Favoritos</button>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="job-card h-100">
+                            <span class="job-tag">Diseñador UX/UI</span>
+                            <div class="job-info mt-3">
+                                <p><strong>Empresa:</strong> Agencia digital</p>
+                                <p><strong>Ubicación:</strong> León, Guanajuato</p>
+                                <p><strong>Modalidad:</strong> Híbrida</p>
+                            </div>
+                            <p class="compatibility">Compatibilidad: 85%</p>
+                            <a href="detalle-vacante.html" class="btn btn-light btn-sm">Ver vacante</a>
+                            <button class="btn btn-warning btn-sm btn-favorito" data-id="empleo02" data-puesto="Diseñador UX/UI" data-empresa="Agencia digital" data-ubicacion="León, Guanajuato" data-salario="No especificado" data-modalidad="Híbrida" data-descripcion="Diseño de interfaces y experiencias digitales."><i class="bi bi-star-fill"></i> Favoritos</button>                        
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ACCORDION DE PREGUNTAS -->
+            <section class="mb-4">
+                <h2 class="section-label mb-3"><i class="bi bi-question-circle"></i> Preguntas frecuentes</h2>
+                <div class="accordion shadow-sm" id="preguntasFrecuentes">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#preguntaUno" aria-expanded="true" aria-controls="preguntaUno">¿Qué es UTL TalentMatch?</button>
+                        </h2>
+                        <div id="preguntaUno" class="accordion-collapse collapse show" data-bs-parent="#preguntasFrecuentes">
+                            <div class="accordion-body">Es una plataforma que ayuda a estudiantes recién egresados de la UTL a encontrar oportunidades laborales relacionadas con su perfil profesional.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#preguntaDos" aria-expanded="false" aria-controls="preguntaDos">¿Cómo se calcula la compatibilidad?</button>
+                        </h2>
+                        <div id="preguntaDos" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+                            <div class="accordion-body">Se compara la información de tu perfil, habilidades y preferencias con los requisitos de las vacantes para mostrar un porcentaje aproximado de coincidencia.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#preguntaTres" aria-expanded="false" aria-controls="preguntaTres">¿Puedo guardar vacantes?</button>
+                        </h2>
+                        <div id="preguntaTres" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+                            <div class="accordion-body">Sí, puedes guardar las vacantes de tu interés en Favoritos para consultarlas posteriormente.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#preguntaCuatro" aria-expanded="false" aria-controls="preguntaCuatro">¿TalentMatch garantiza que conseguiré empleo?</button>
+                        </h2>
+                        <div id="preguntaCuatro" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+                            <div class="accordion-body">No. Es una herramienta de apoyo para la búsqueda laboral. La contratación depende de las empresas y de sus procesos de selección.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <button type="button" id="btnCerrarSesion" class="btn btn-danger mb-4" data-cerrar-sesion><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+
+            <footer class="app-footer text-center py-3">© 2026 UTL TalentMatch · Cuatro sin control - Desarrolladora: <strong>América Estefanía</strong></footer>
+        </main>
+    </div>
+
+<!-- MODAL FAVORITOS -->
+                <div class="modal fade" id="modalFavorito" tabindex="-1" aria-labelledby="tituloModalFavorito" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="tituloModalFavorito"><i class="bi bi-star-fill text-warning"></i> Vacante seleccionada</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                            </div>
+                            <div class="modal-body text-center">
+                                <p id="textoFavorito" class="fw-semibold">Seleccionaste una vacante.</p>
+                                <p class="text-muted mb-0">Esta seguro de guardar en favoritos? .</p>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                                <button type="button" class="btn btn-primary">Aceptar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    <!-- Bootstrap JS: carrusel y accordion -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/auth.js"></script>
+    <script>
+        TalentAuth.protegerPagina(["egresado"]);
+    </script>
+    <script src="JS/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTL TalentMatch | Detalle de vacante</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="CSS/miEstilo.css" rel="stylesheet">
+</head>
+
+<body> 
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-1 menu-lateral">
+                <a href="dashboard.html" class="nav-link">
+                    <i class="bi bi-house-fill"></i>
+                </a>
+                <a href="busqueda.html" class="nav-link">
+                    <i class="bi bi-search"></i>
+                </a>
+                <a href="favoritos.html" class="nav-link">
+                    <i class="bi bi-star-fill"></i>
+                </a>
+                <a href="perfil.html" class="nav-link">
+                    <i class="bi bi-person-fill"></i>
+                </a>
+            </div>
+            
+            <div class="col-11 contenido">
+                <div class="tarjeta">
+                    <div class="row">
+                        <div class="col-md-7">
+                            <h1>Desarrollador Web Junior</h1>
+                            <p>Empresa: DICOTECH</p>
+                            <p>Ubicación: León, Guanajuato</p>
+                            <p>Información</p>
+                            <p>Descripción del puesto</p>
+                            <p>Desarrollo y mantenimiento de aplicacionesweb para proyectos digitales.</p>
+                            <p>Modalidad: Híbrida</p>
+                            <p>Salario: $12,000 - $16,000</p>
+                        </div>
+
+                        <div class="col-md-5 requisitos">
+                            <p>Requisitos</p>
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Bases de datos</li>
+                                <li>Trabajo en equipo</li>
+                            </ul>
+                            
+                            <div class="compatibilidad">
+                                <p>Compatibilidad con la vacante: 90%</p>
+                                <a href="compatibilidad.html" class="btn boton-compatibilidad">
+                                    Ver compatibilidad
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="app-footer">
+        © 2026 UTL TalentMatch · Cuatro sin control - Desarrolladora:
+        <strong>Cristina Sanchez</strong>
+    </footer>
+    <!-- Autenticación -->
+<script src="JS/auth.js"></script>
+
+<!-- Protección exclusiva para egresados -->
+<script>
+    TalentAuth.protegerPagina(["egresado"]);
+</script>
+<!-- Funciones generales de la aplicación -->
+<script src="JS/app.js"></script>
+</body>
+</html>
